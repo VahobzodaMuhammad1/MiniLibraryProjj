@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Muhammad\\Desktop\\MiniLibrary\\Domain\\Domain.csproj": {}
+    "C:\\Users\\Muhammad\\Desktop\\Projects\\MiniLibrary\\Domain\\Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Muhammad\\Desktop\\MiniLibrary\\Domain\\Domain.csproj": {
+    "C:\\Users\\Muhammad\\Desktop\\Projects\\MiniLibrary\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Muhammad\\Desktop\\MiniLibrary\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Muhammad\\Desktop\\Projects\\MiniLibrary\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Users\\Muhammad\\Desktop\\MiniLibrary\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Users\\Muhammad\\Desktop\\Projects\\MiniLibrary\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\Muhammad\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Muhammad\\Desktop\\MiniLibrary\\Domain\\obj\\",
+        "outputPath": "C:\\Users\\Muhammad\\Desktop\\Projects\\MiniLibrary\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Muhammad\\AppData\\Roaming\\NuGet\\NuGet.Config"

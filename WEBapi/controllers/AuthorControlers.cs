@@ -16,15 +16,26 @@ public async Task<List<Author>> GetAll()
 }
 
 [HttpPost]
-public async Task<IActionResult> AddAuthor(Author author)
+public async Task<IActionResult> AddAuthor(AuthorDTO author)
 {
-    await _authorRepository.AddAsync(author);
+    var a = new AuthorControlers()
+    {
+        name = author.Name,
+        country = author.Country
+    };
+    await _authorRepository.AddAsync(a);
     return Ok();
 }
 [HttpPut]
-public async Task<IActionResult> UpdateAuthor(Author author)
+public async Task<IActionResult> UpdateAuthor(UpdateAuthorDTO author)
 {
-    await _authorRepository.UpdateAsync(author);
+    var a = new Author()
+    {
+        Id = author.Id,
+        name = author.Name,
+        country = author.Country
+    };
+    await _authorRepository.UpdateAsync(a);
     return Ok();
 }
 [HttpDelete("{id}")]
